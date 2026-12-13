@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# 大文件（模型权重等）
+*.gguf
+*.safetensors
+*.pt
+*.bin
+*.h5
+*.ckpt
+checkpoints/
+output/
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统临时文件
+*.tmp
+*.bak
+*.zip
